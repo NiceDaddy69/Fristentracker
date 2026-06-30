@@ -1,1 +1,35 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fristen.</title>
+    <script src="https://unpkg.com/react@18/umd/react.development.js" crossorigin></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js" crossorigin></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+<body style="margin: 0; padding: 20px; background-color: #EEF1F6;">
 
+    <div id="root"></div>
+
+    <script type="text/babel">
+        // Dummy für window.storage, falls nicht vorhanden, damit es keine Fehler gibt
+        if (!window.storage) {
+            window.storage = {
+                get: async (key) => ({ value: localStorage.getItem(key) }),
+                set: async (key, val) => localStorage.setItem(key, val)
+            };
+        }
+
+        // --- HIER DEINEN ES-EXPORT EDITIEREN ---
+        // Entferne das "export default" und schreibe stattdessen "function FristenTracker() {"
+        
+        // [Füge hier den kompletten Inhalt deiner Fristentracker.jsx ein, 
+        //  aber ändere Zeile 108 ab in: function FristenTracker() {  ]
+
+        // Am Ende der Datei (nach der schließenden Klammer von MandantModal) fügst du dies hinzu:
+        const root = ReactDOM.createRoot(document.getElementById('root'));
+        root.render(<FristenTracker />);
+    </script>
+</body>
+</html>
